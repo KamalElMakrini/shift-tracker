@@ -1,0 +1,8 @@
+.venv/
+.spyproject/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+settings.json
+*.db
+exports/
